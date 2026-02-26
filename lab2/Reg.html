@@ -8,18 +8,53 @@
     <h1>Registration Form</h1>
 
     <form>
+        <fieldset>
+        <legend>Personal</legend>
         <label>Name:</label><br>
         <input type="text" name="name"><br><br>
+
+        <label>Registration Number:</label><br>
+        <input type="number" name="number"><br><br>
 
         <label>Email:</label><br>
         <input type="email" name="email"><br><br>
 
         <label>Password:</label><br>
         <input type="password" name="password"><br><br>
-
-        <input type="submit" value="Register">
+</fieldset>
+        
+        <!-- <input type="submit" value="Register"> -->
     </form>
+<br>
+    <form action="">
+         <fieldset>
+        <legend>Academic Information</legend>
+        <label for="">Select Courses</label> <br>
+<select id="Select Courses" name="Select Courses">
+  <option value="Select Courses">Select Courses</option>
+  <option value="Management">Management</option>
+  <option value="Web development">Web development</option>
+  <option value="Automata">Automata</option>
+  <option value="Calculas">Calculas</option>
 
+</select>
+<br>
+<br>
+    <label for="">Semester</label> <br>
+    <input type="radio" value="1" name="semester"> 1
+    <input type="radio" value="2" name="semester"> 2
+    <input type="radio" value="3" name="semester"> 3
+    <input type="radio" value="4" name="semester"> 4
+         </fieldset>
+    <br>
+     <fieldset>
+        <legend>Agreement</legend>
+    <input type="checkbox"> I agree to the Terms and Conditions
+     </fieldset>
+     <br>
+    <input type="button" value="Clear Form">
+    <input type="button" value="Register">
+    </form>
     <br>
     <a href="index.html">Back to Home</a>
 
